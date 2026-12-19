@@ -1,0 +1,4 @@
+interface:
+  display_name: "Telegram User Session"
+  short_description: "Read and search Telegram through Telex; sends only after confirmation"
+  default_prompt: "Use $telegram-user-session to read or search my Telegram. Ask me to confirm the account, chat and text before any send."
